@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@300..700&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap&family=Urbanist:ital,wght@0,100..900;1,100..900&family=Wix+Madefor+Text:ital,wght@0,400..800;1,400..800&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Varela+Round&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sulphur+Point:wght@300;400;700&display=swap');
+/* REMIX ICONS */
+@import url('https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css');
+/* PHOSPHOR ICONS */
+@import url('https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css');
+@import url('https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css');
+@import url('https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/thin/style.css');
+@import url('https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/light/style.css');
+@import url('https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css');
+@import url('https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/duotone/style.css');
+
+* {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #fff;
+}
+
+body {
+    font-family: 'Google Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0a0a0a;
+    color: #fff;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #bdc3c7;
+}
+
+/* Seção Principal (Hero) com o Botão de Download */
+.hero {
+    text-align: center;
+    padding: 5rem 1rem;
+    background-color: #0a0a0a;
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+    line-height: 1.6;
+}
+
+.download-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 18px 40px;
+    font-size: 1.3rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 200;
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+    background-color: #cbcbcb;
+}
+
+.link-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 8px 20px;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 200;
+    transition: all 0.3s ease;
+    margin-top: 18px;
+}
+
+.link-btn:hover {
+    background-color: #cbcbcb;
+}
+
+.version-info {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    margin-top: 15px;
+}
+
+/* Seção de Benefícios */
+.benefits {
+    padding: 0.2rem 1rem 1rem 1rem;
+    background-color: #0a0a0a;
+    text-align: center;
+}
+
+.redes-sociais {
+    padding: 0 5rem 0;
+    background-color: #0a0a0a;
+    text-align: left;
+}
+
+.benefits h2 {
+    font-size: 2rem;
+    color: #c7c7c7;
+}
+
+.benefits-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #1b1b1b;
+    padding: 2.5rem 1.5rem;
+    border-radius: 12px;
+    flex: 1 1 250px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #ffffff;
+    margin: 15px 0 10px 0;
+    font-size: 1.3rem;
+}
+
+.card p {
+    color: #ffffff7b;
+    line-height: 1.2;
+    font-size: 0.95rem;
+    text-align: justify;
+    margin: 0;
+}
+
+.card img {
+    width: 80px;
+}
+
+.icon {
+    font-size: 3.5rem;
+    margin-bottom: 5px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #0a0a0a;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}
+
+.link{
+    cursor: pointer;
+    color: #4da3ff;
+}
+.link:hover {
+    background-color: #ffffff17;
+    color: #afd6ff;
+}
