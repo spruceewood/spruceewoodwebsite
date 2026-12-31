@@ -6,21 +6,26 @@
   meu site pessoal onde coloco meus projetos, redes sociais e etc. (coisas que eu faço kkkkk), para fazer esse site inspirei e usei o estilo do android material expressive 3. fique à vontade pra explorar o código e se quiser replicar pode tbm (mas dê uma estrela eh kkkk).
 </p>
 
-# ❤️ gostaria de ajudar meus projetos?
-Considere doar para esse projeto de vários do ecossistema Foooly
-### [Doar](https://foooly.com/doar)
-[![Deploy](https://shields.io)](https://vercel.app)
-[![Releases](https://shields.io)](https://github.com)
+### ❤️ gostaria de ajudar meus projetos?
+considere doar para esse projeto de vários do ecossistema Foooly
+### [doar ↗](https://foooly.com/doar)
 
+### 📫 projetos
+- [foooly ↗](https://foooly.com)
+    - foooly é um site e app de música voltado para a comunidade enviar suas músicas, e que artistas independentes possam compartilhar sua música gratuitamente.
+- [foooly play ↗](https://foooly.com/play)
+    - assista a filmes, séries, animes e tv utilizando de addons feitos pela comunidade do stremio. assista gratuitamente sem anúncios.
+- [foooly news ↗](https://news.foooly.com)
+    - noticias resumidas pra você, cobertura ao vivo quando houver, fique ligado no [tá no papo ↗](https://linktr.ee/tanopapo) para receber em primeira mão.
+- [filekit ↗](https://foooly.com/filekit)
+    - baixe vídeos, áudios de qualquer site suportado usando ytdlp e ffmpeg gratuitamente.
+- mais em breve viu 🥰
 
 ---
 
-### ℹ️ **Criado por**
+**spruceewood***  
 
-**Spruceewood**  
-
-[Seguir no Instagram](https://instagram.com/spruceewood)<br>
-[Doe e suporte o projeto](https://foooly.com/doar)
+[seguir no instagram ↗](https://instagram.com/spruceewood)
 
 ## 📝 Licença
 
